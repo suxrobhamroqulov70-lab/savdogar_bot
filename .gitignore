@@ -1,0 +1,14 @@
+# Environments
+.env
+
+# Database
+database.db
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Uploads / Exports
+*.pdf
+*.xlsx
+*.csv

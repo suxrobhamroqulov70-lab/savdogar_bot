@@ -1,0 +1,7 @@
+aiogram
+aiosqlite
+pydantic-settings
+python-dotenv
+reportlab
+pandas
+openpyxl
